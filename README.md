@@ -254,11 +254,11 @@ Aspiring **AI & Machine Learning Engineer** passionate about building intelligen
 - Git
 - REST APIs
 
-📧 Email: your-email@example.com
+📧 Email: prajwal1985badiger@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: https://www.linkedin.com/in/prajwal-badiger-9a24a32a5
 
-🌐 GitHub: https://github.com/your-username
+🌐 GitHub: https://github.com/Prajwal-1985
 
 ---
 

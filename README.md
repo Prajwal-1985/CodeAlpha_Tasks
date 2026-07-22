@@ -205,8 +205,7 @@ These projects strengthened my understanding of
 
 | FAQ Chatbot | Language Translator |
 |-------------|---------------------|
-| <img width="1247" height="908" alt="image" src="https://github.com/user-attachments/assets/b2eeb1fc-455e-4dc5-a493-d00bb3f42a38" />
- | <img width="1743" height="947" alt="image" src="https://github.com/user-attachments/assets/12495f46-49e5-4fd0-81dd-00ef7d977cff" />
+| <img width="1247" height="908" alt="Screenshot 2026-07-23 003827" src="https://github.com/user-attachments/assets/f7269db1-6661-4576-84d8-368b528f5951" /> | <img width="1743" height="947" alt="Screenshot 2026-07-23 004933" src="https://github.com/user-attachments/assets/d8c2aea4-596c-4d76-a137-fcbcb003c2c5" />
  |
 
 ---
